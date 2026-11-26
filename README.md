@@ -1,6 +1,6 @@
 # Shein Scraper API
 
-[![Oxylabs promo code](https://github.com/oxylabs/shein-scraper/blob/main/20-Shein-Scraper-API.png)](https://oxylabs.io/pages/gitoxy?utm_source=877&utm_medium=affiliate&groupid=877&utm_content=shein-scraper-github&transaction_id=102f49063ab94276ae8f116d224b67)
+[![Oxylabs promo code](https://github.com/oxylabs/shein-scraper/blob/main/20-Shein-Scraper-API.png)](https://oxylabs.io/pages/gitoxy?utm_source=github&utm_medium=referral&utm_content=shein-scraper&utm_campaign=banner&groupid=877)
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-Oxylabs [Shein Scraper](https://oxylabs.io/products/scraper-api/ecommerce/shein?utm_source=github&utm_medium=repositories&utm_campaign=product) (part of all-in-one Web Scraper API) is a real-time data gathering solution that uses a fast-adapting infrastructure for effortless Shein product data extraction. It combines **automated proxy management, web data access, and parsing** to collect structured data from any public website at scale.
+Oxylabs [Shein Scraper](https://oxylabs.io/products/scraper-api/ecommerce/shein?utm_source=github&utm_medium=referral&utm_content=shein-scraper&groupid=877) (part of all-in-one Web Scraper API) is a real-time data gathering solution that uses a fast-adapting infrastructure for effortless Shein product data extraction. It combines **automated proxy management, web data access, and parsing** to collect structured data from any public website at scale.
 
 This brief guide explains how the Shein Scraper works and provides code examples to get started right away.
 
