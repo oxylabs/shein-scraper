@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-Oxylabs [Shein Scraper](https://oxylabs.io/products/scraper-api/ecommerce/shein?utm_source=github&utm_medium=referral&utm_content=shein-scraper&groupid=877) (part of all-in-one Web Scraper API) is a real-time data gathering solution that uses a fast-adapting infrastructure for effortless Shein product data extraction. It combines **automated proxy management, web data access, and parsing** to collect structured data from any public website at scale.
+Oxylabs’ [Shein Scraper](https://oxylabs.io/products/web-api/scrape/ecommerce/shein?utm_source=github&utm_medium=referral&utm_content=shein-scraper&groupid=877) is a dedicated endpoint for collecting public Shein product data, reached through [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=shein-scraper&groupid=877). It combines **automated proxy management, web data access, and parsing** to collect structured data from any public website at scale.
 
 This brief guide explains how the Shein Scraper works and provides code examples to get started right away.
 
@@ -31,6 +31,8 @@ Shein serves much of its content through JavaScript and blocks plain HTTP client
 many pages, so a simple script stops working quickly. Oxylabs runs each request through a
 residential proxy, renders the page and retries on failure, so you get the page content instead of
 a block page. You send a URL for any category, search and product pages; the API returns the result.
+
+> **About this guide:** Web Scraper API is currently available to existing customers only — the documentation now lists it as *Web Scraper API (Classic)*. It is kept for customers who already use Web Scraper API. If you are new to Oxylabs, use [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=shein-scraper&groupid=877) and the [Web API documentation](https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=shein-scraper&groupid=877) instead.
 
 ### How it works
 
